@@ -3,8 +3,9 @@
 The [Model Context Protocol](https://modelcontextprotocol.io) server for the
 [Scrapingdog](https://www.scrapingdog.com) APIs, hosted at **`https://mcp.scrapingdog.com/mcp`**.
 
-It gives an AI assistant 35 tools for live web data — Google SERPs, Maps, News, Shopping, Lens,
-Amazon, LinkedIn, YouTube, X, Walmart, eBay, screenshots and a general-purpose scraper — each
+It gives an AI assistant 101 tools for live web data — Google SERPs, Maps, News, Shopping, Lens,
+Amazon, Walmart, eBay, LinkedIn, YouTube, X, Instagram, TikTok, Facebook, Airbnb, Booking.com, Yelp,
+screenshots, a general-purpose scraper and more — each
 backed by the corresponding Scrapingdog endpoint.
 
 There is nothing to install. Point your client at the URL and send your own API key.
@@ -70,7 +71,7 @@ this service.
 
 | Path | What it is |
 | --- | --- |
-| `src/endpoints.ts` | The 35 endpoints, declared. **Adding an API means appending one object here** — no handler code. |
+| `src/endpoints.ts` | The 101 endpoints, declared. **Adding an API means appending one object here** — no handler code. |
 | `src/server.ts` | Builds the MCP server and derives each tool's schema from that registry |
 | `src/client.ts` | The HTTP client for api.scrapingdog.com |
 | `src/auth.ts` | API-key verification and caching |
